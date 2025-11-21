@@ -1,16 +1,150 @@
-# React + Vite
+🛡️ Cybersecurity Dashboard
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+<img width="1536" height="1024" alt="cyberdashlogo" src="https://github.com/user-attachments/assets/a4495947-1594-4391-9930-51ce622cee19" />
 
-Currently, two official plugins are available:
+A modern, interactive, and developer-friendly cybersecurity toolkit built with React, Tailwind CSS, and Framer Motion!
+.
+This dashboard provides quick access to essential security tools such as password strength analysis, IP lookup, hash generation, threat intelligence feeds, and simulated system monitoring.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🚀 Features
 
-## React Compiler
+- 🔐 **Password Strength Checker**
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+	Analyze password entropy and security levels with real-time feedback.
 
-## Expanding the ESLint configuration
+- 🌍 **IP Address Lookup**
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+	Retrieve IP details such as location, ISP, timezone, and ASN using public APIs.
+
+- 🧩 **Hash Generator**
+
+	Generate cryptographic hashes (MD5, SHA1, SHA256) instantly.
+
+- ⚠️ **Threat Intelligence Feed**
+
+	Fetch and view the latest cybersecurity threats and vulnerabilities.
+
+- 🖥️ **System Monitor**
+
+	Simulated resource monitoring with CPU and memory usage updates.
+
+- 🎨 **Smooth UI + Animations**
+
+	Built with Tailwind CSS (Dark/Light mode), Framer Motion (Animations), and Lucide React (icon set).
+
+- **Desktop View**
+  
+  <img width="1365" height="681" alt="cyberdashdesktopview" src="https://github.com/user-attachments/assets/3b34dd5f-52a4-47b3-a3fd-fcad3cf4aedc" />
+
+
+## 📁 Project Structure
+
+```
+cybersecurity-dashboard/
+│
+├── public/
+│   └── assets/
+│
+├── src/
+│   ├── components/
+│   │   ├── Sidebar.jsx
+│   │   ├── Navbar.jsx
+│   │   ├── ToolCard.jsx
+│   │   ├── SectionHeader.jsx
+│   │   └── ThemeToggle.jsx
+│   │
+│   ├── pages/
+│   │   ├── Dashboard.jsx
+│   │   ├── PasswordTool.jsx
+│   │   ├── IpLookupTool.jsx
+│   │   ├── ThreatFeed.jsx
+│   │   ├── HashChecker.jsx
+│   │   └── SystemMonitor.jsx
+│   │
+│   ├── layouts/
+│   │   └── MainLayout.jsx
+│   │
+│   ├── utils/
+│   │   ├── password.js
+│   │   ├── iplookup.js
+│   │   ├── hashChecker.js
+│   │   └── constants.js
+│   │
+│   ├── App.jsx
+│   └── main.jsx
+│
+├── package.json
+└── README.md
+```
+
+## 🛠️ Tech Stack
+
+- **Frontend:** React, Vite, JSX
+- **Styling:** Tailwind CSS
+- **Animations:** Framer Motion
+- **Icons:** Lucide React
+- **API:** ip-api.com (and custom threat feed)
+- **Hashing:** crypto-js
+- **Routing:** React Router DOM
+
+## ⚙️ Installation & Setup
+
+1️⃣ Clone the repository
+
+```bash
+git clone https://github.com/Cyb3rflex/cybersecurity-dashboard.git
+cd cybersecurity-dashboard
+```
+
+2️⃣ Install dependencies
+
+```bash
+npm install
+```
+
+3️⃣ Run the development server
+
+```bash
+npm run dev
+```
+
+4️⃣ Build for production
+
+```bash
+npm run build
+```
+
+## 🌍 Available Tools
+
+| Tool | Path | Description |
+|------|------|-------------|
+| Dashboard | `/` | Overview & quick access |
+| Password Checker | `/password` | Strength scoring + feedback |
+| IP Lookup | `/iplookup` | Geolocation & ASN lookup |
+| Threat Feed | `/threats` | Latest CVE & attack intel |
+| Hash Generator | `/hash` | MD5, SHA1, SHA256 generation |
+| System Monitor | `/monitor` | CPU/Memory simulation |
+
+## 🎯 Roadmap / Future Upgrades
+
+- ✔️ Add JWT Decoder
+- ✔️ Add Port Scanner (API-based)
+- ✔️ Add WHOIS Lookup
+- ✔️ Add DNS Lookup
+- ✔️ Add Data Breach Checker (HIBP API)
+- ✔️ Add Dark Mode persistence
+
+## 📌 Contributing
+
+Pull requests are welcome! If you have ideas, improvements, or want to add new tools, feel free to open an issue.
+
+## 📜 License
+
+This project is licensed under the MIT License — free to use and modify.
+
+## 👨‍💻 Developer
+
+Mitchel
+Full-Stack Developer | Cybersecurity Analyst
+Nigeria 🇳🇬
+
